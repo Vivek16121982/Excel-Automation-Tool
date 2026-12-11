@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 pandas
 openpyxl
+=======
+pandas
+openpyxl
+>>>>>>> a97f52f82e9b6d2fbd71ab9f49075e5b928e3baf
 matplotlib
