@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 📊 Excel Sales Report Automation Tool
 
 An Excel automation project built with Python that transforms raw sales data into meaningful business insights. The tool automatically analyzes sales records, generates KPIs, creates visualizations, and exports professional Excel reports, reducing manual reporting effort and improving efficiency.
